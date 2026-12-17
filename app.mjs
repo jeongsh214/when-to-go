@@ -96,8 +96,8 @@ function render(c, p, top, nights, today, warn, refRaw) {
   const fare = (b) => (!b ? "" : b >= 1 ? ' <span class="muted">· ✈ 한국 연휴 출발(항공권 비쌀 수 있음·추정)</span>' : ' <span class="muted">· ✈ 주말 출발</span>');
 
   $("today").textContent = `${c.name} 현지 오늘 ${today}(${WEEK[L.weekday(today)]})`;
-  if (String(c.crit.근거).startsWith("근거 약함"))
-    warn.push(`⚠ 근거 약함 — ${c.crit.점수 == null ? "공식 추천월이 없어 다른 곳 공통 규칙을 써요(이 도시로 검증 안 됨)" : "공식 출처끼리 추천월이 달라 근거가 약해요"}.`);
+  const weak = !String(c.crit.근거).startsWith("근거 약함") ? "" :  // 2026-12-18 대표 지시: 추천 바로 아래
+    `<div class="warn">⚠ 근거 약함 — ${c.crit.점수 == null ? "공식 추천월이 없어 다른 곳 공통 규칙을 써요(이 도시로 검증 안 됨)" : "공식 출처끼리 추천월이 달라 근거가 약해요"}.</div>`;
   $("warn").innerHTML = warn.map((w) => `<div class="warn">${w}</div>`).join("");
 
   // ---------- 네온(맨 위, 탭을 바꿔도 그대로) ----------
@@ -126,6 +126,7 @@ function render(c, p, top, nights, today, warn, refRaw) {
     h += `<div class="rank"><div class="r1"><span><span class="muted">${i + 2}위</span> · ${md_(r.출발)} (${WEEK[L.weekday(r.출발)]}) 출발` +
       `${evText(range(r.출발, nights + 1))}${fare(r.가격부담)}</span><b style="color:${tc}">${s} ${r.기대충족일수.toFixed(1)}일</b></div></div>`;
   });
+  h += weak;
   const hit0 = [...new Set(days0.map(L.month))].filter((m) => c.typhoon.months.includes(m)).sort((a, b) => a - b);
   if (hit0.length) h += `<p class="cap">⚠ 1위 여행이 태풍 시기(${hit0.join("·")}월)예요. 자세한 건 맨 아래 기준.</p>`;
   $("t1").innerHTML = h;
