@@ -1,0 +1,13 @@
+도시,영문,위도,경도,시간대,좌표출처
+도쿄,tokyo,35.6762,139.6503,Asia/Tokyo,여행지선호표.csv(자료조사팀) / 시간대 IANA tz
+오사카,osaka,34.6937,135.5023,Asia/Tokyo,여행지선호표.csv(자료조사팀) / 시간대 IANA tz
+후쿠오카,fukuoka,33.5902,130.4017,Asia/Tokyo,여행지선호표.csv(자료조사팀) / 시간대 IANA tz
+삿포로,sapporo,43.0618,141.3545,Asia/Tokyo,여행지선호표.csv(자료조사팀) / 시간대 IANA tz
+오키나와(나하),naha,26.2124,127.6809,Asia/Tokyo,여행지선호표.csv(자료조사팀) / 시간대 IANA tz
+다낭,danang,16.0544,108.2022,Asia/Ho_Chi_Minh,여행지선호표.csv(자료조사팀) / 시간대 IANA tz
+나트랑,nhatrang,12.2388,109.1967,Asia/Ho_Chi_Minh,여행지선호표.csv(자료조사팀) / 시간대 IANA tz
+방콕,bangkok,13.7563,100.5018,Asia/Bangkok,여행지선호표.csv(자료조사팀) / 시간대 IANA tz
+세부,cebu,10.3157,123.8854,Asia/Manila,여행지선호표.csv(자료조사팀) / 시간대 IANA tz
+타이베이,taipei,25.033,121.5654,Asia/Taipei,여행지선호표.csv(자료조사팀) / 시간대 IANA tz
+괌,guam,13.4443,144.7937,Pacific/Guam,여행지선호표.csv(자료조사팀) / 시간대 IANA tz
+로마,rome,41.9028,12.4964,Europe/Rome,여행지선호표.csv(자료조사팀) / 시간대 IANA tz

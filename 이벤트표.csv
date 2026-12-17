@@ -1,0 +1,83 @@
+﻿city,목적,이름,시작,끝,연도,근거,출처
+tokyo,벚꽃,벚꽃(소메이요시노),03-24,04-07,평년,개화 평년 3/24(선호표·JMA) ~ 만개 평년 3/31(JMA) + 7일(가정),https://www.data.jma.go.jp/sakura/data/sakura_kaika.html ; https://www.data.jma.go.jp/sakura/data/sakura_mankai.html
+osaka,벚꽃,벚꽃(소메이요시노),03-27,04-11,평년,개화 평년 3/27(선호표·JMA) ~ 만개 평년 4/4(JMA) + 7일(가정),https://www.data.jma.go.jp/sakura/data/sakura_kaika.html ; https://www.data.jma.go.jp/sakura/data/sakura_mankai.html
+fukuoka,벚꽃,벚꽃(소메이요시노),03-22,04-07,평년,개화 평년 3/22(선호표·JMA) ~ 만개 평년 3/31(JMA) + 7일(가정),https://www.data.jma.go.jp/sakura/data/sakura_kaika.html ; https://www.data.jma.go.jp/sakura/data/sakura_mankai.html
+sapporo,벚꽃,벚꽃(소메이요시노),05-01,05-13,평년,개화 평년 5/1(선호표·JMA) ~ 만개 평년 5/6(JMA) + 7일(가정),https://www.data.jma.go.jp/sakura/data/sakura_kaika.html ; https://www.data.jma.go.jp/sakura/data/sakura_mankai.html
+naha,벚꽃,히칸자쿠라,01-16,02-11,평년,개화 평년 1/16(선호표·JMA) ~ 만개 평년 2/4(JMA) + 7일(가정),https://www.data.jma.go.jp/sakura/data/sakura_kaika.html ; https://www.data.jma.go.jp/sakura/data/sakura_mankai.html
+sapporo,눈,삿포로 눈축제,02-04,02-11,2027,선호표 '눈축제 2027-02-04~02-11',https://www.snowfes.com/
+sapporo,눈,1월 많은 눈(평년 강설 137cm),01-01,01-31,평년,선호표 '강설 평년 1월 137cm'(달 단위라 1월 전체로 둠),https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=14&block_no=47412
+tokyo,축제·행사,일루미네이션,11-01,02-28,평년,"선호표 '일루미네이션 11～2월' · GO TOKYO 겨울 일루미네이션 가이드 2026(대부분 11월 시작, 도쿄돔시티 2027-02-28까지) — Gemini(Antigravity) 교차 확인 2026-12-18에서 옛 출처(스미다가와 불꽃 페이지) 오류를 찾아 고침",https://www.gotokyo.org/jp/story/guide/winter-illuimnation-guide/index.html
+osaka,축제·행사,덴진마쓰리,07-24,07-25,평년,선호표 '덴진마쓰리 7/24~25',https://osaka-info.jp/en/event/osakatenmangu-tenjinsai/
+fukuoka,축제·행사,하카타 돈타쿠,05-03,05-04,평년,선호표 '하카타 돈타쿠 5/3~4',https://gofukuoka.jp/f-festival.html
+fukuoka,축제·행사,하카타 기온 야마카사,07-01,07-15,평년,선호표 '야마카사 7/1~15',https://gofukuoka.jp/f-festival.html
+fukuoka,축제·행사,호조야,09-12,09-18,평년,선호표 '호조야 9/12~18',https://gofukuoka.jp/f-festival.html
+naha,축제·행사,고래 보기,01-01,01-31,평년,선호표 '1월 고래'(달 단위라 1월 전체로 둠),https://visitokinawajapan.com/plan-your-trip/when-to-visit-climate-seasons
+naha,축제·행사,에이사,08-01,08-31,평년,선호표 '8월 에이사'(달 단위라 8월 전체로 둠),https://visitokinawajapan.com/plan-your-trip/when-to-visit-climate-seasons
+danang,축제·행사,다낭 국제불꽃축제,05-30,07-11,2026,선호표 '2026-05-30~07-11',https://danangfantasticity.com/en/news/diff-2026-is-scheduled-to-take-place-from-may-30-to-july-11-2026
+bangkok,축제·행사,송끄란,04-13,04-15,평년,선호표 '송끄란 4/13~15',https://www.tatnews.org/2024/03/celebrating-unesco-listed-songkran-in-thailand-and-other-festivals-throughout-april-2024
+bangkok,축제·행사,러이끄라통,11-24,11-24,2026,선호표 '러이끄라통 2026-11-24',https://www.tatnews.org/2026/11/loi-krathong-2026-lights-up-thailands-rivers-and-historic-cities/
+cebu,축제·행사,시눌로그 그랜드 퍼레이드,01-17,01-17,2027,시눌로그 재단 공식 2027: 그랜드 퍼레이드 2027-01-17(일) — Gemini(Antigravity) 교차 확인 2026-12-18에서 '1월 전체'를 확정 날짜로 고침,https://www.sinulogfoundationinc.com/festival/2027/
+taipei,축제·행사,타이베이 등불축제,02-25,03-15,2026,선호표 '2026-02-25~03-15'(2027 날짜는 선호표에 없음),https://taiwanderers.com/taipei-lantern-festival/
+guam,축제·행사,해방의 날,07-21,07-21,평년,선호표 '해방의 날 7/21',https://www.visitguam.com/liberation80/
+rome,축제·행사,로마 탄생일,04-21,04-21,평년,선호표 '로마 탄생일 4/21',https://www.turismoroma.it/en/events/natale-di-roma-2026
+rome,축제·행사,페라고스토,08-15,08-15,평년,선호표 '페라고스토 8/15',https://www.turismoroma.it/en/page/august-rome-key-dates-and-events-today-past
+tokyo,축제·행사,오다이바 레인보우 불꽃,12-26,12-26,2026,코덱스 웹 조사(2026-12-18): 도쿄만 야경을 배경으로 연말 불꽃놀이가 펼쳐진다 — 척척이가 링크 열어 확인,https://www.gotokyo.org/jp/spot/ev278/index.html
+tokyo,축제·행사,센소지 신년 대기도회,01-01,01-07,평년,코덱스 웹 조사(2026-12-18): 아사쿠사 센소지 본당에서 새해의 무사와 복을 비는 법회가 열린다 — 척척이가 링크 열어 확인,https://www.senso-ji.jp/annual_event/
+tokyo,축제·행사,황거 신년 일반참하,01-02,01-02,2027,코덱스 웹 조사(2026-12-18): 황거 안뜰에서 일왕 일가의 새해 인사를 듣는 일반 공개 행사다 — 척척이가 링크 열어 확인,https://www.gotokyo.org/jp/spot/ev157/index.html
+tokyo,축제·행사,유시마 텐만구 매화,02-01,02-28,평년,코덱스 웹 조사(2026-12-18): 예년 2월에는 학문의 신사에서 분홍색과 흰색 매화를 감상하기 좋다 — 척척이가 링크 열어 확인 (달 단위 철이라 그 달 전체로 둠),https://www.gotokyo.org/en/spot/116/index.html
+tokyo,축제·행사,도쿄 단풍철,11-01,11-30,평년,코덱스 웹 조사(2026-12-18): 도쿄 관광청이 단풍 여행에 추천하는 달로 명소별 절정은 다르다 — 척척이가 링크 열어 확인 (달 단위 철이라 그 달 전체로 둠),https://www.gotokyo.org/jp/story/guide/november/index.html
+osaka,축제·행사,미도스지 일루미네이션,12-18,12-31,2026,코덱스 웹 조사(2026-12-18): 우메다에서 난바까지 약 4㎞의 가로수 조명이 밤거리를 수놓는다 — 척척이가 링크 열어 확인 (달 단위 철이라 그 달 전체로 둠),https://hikari-kyoen.com/core/midosuji/
+osaka,축제·행사,오사카성 일루미나주,12-18,12-31,2026,코덱스 웹 조사(2026-12-18): 니시노마루 정원에서 천수각과 오사카 역사를 주제로 한 조명을 감상한다 — 척척이가 링크 열어 확인 (달 단위 철이라 그 달 전체로 둠),https://osaka-info.jp/event/osaka-castle-illuminage2026/
+osaka,축제·행사,오사카성 일루미나주,01-01,02-14,2027,코덱스 웹 조사(2026-12-18): 니시노마루 정원에서 오사카성의 야경과 겨울 조명을 함께 감상한다 — 척척이가 링크 열어 확인 (달 단위 철이라 그 달 전체로 둠),https://osaka-info.jp/event/osaka-castle-illuminage2026/
+osaka,축제·행사,이마미야 에비스 도카에비스,01-09,01-11,평년,코덱스 웹 조사(2026-12-18): 복을 부르는 조릿대에 장식을 달며 장사 번창을 기원하는 겨울 축제다 — 척척이가 링크 열어 확인,https://www.imamiya-ebisu.jp/
+osaka,축제·행사,나가이 식물원 매화,02-01,02-28,평년,코덱스 웹 조사(2026-12-18): 예년 2월에는 여러 품종의 매화가 피어 사진을 찍기 좋다 — 척척이가 링크 열어 확인 (달 단위 철이라 그 달 전체로 둠),https://botanical-garden.nagai-park.jp/about/seasons/
+osaka,축제·행사,스미요시 축제 본행사,07-30,08-01,평년,코덱스 웹 조사(2026-12-18): 스미요시타이샤에서 사카이로 향하는 대형 신여 행렬이 절정을 이룬다 — 척척이가 링크 열어 확인,https://sumiyoshitaisha.net/events/annualevents/08.html
+fukuoka,축제·행사,빛의 거리 하카타,12-18,12-31,2026,코덱스 웹 조사(2026-12-18): 하카타역 광장에 대형 조형물과 음악에 맞춘 조명 쇼가 펼쳐진다 — 척척이가 링크 열어 확인 (달 단위 철이라 그 달 전체로 둠),https://yokanavi.com/features/256485
+fukuoka,축제·행사,빛의 거리 하카타,01-01,01-11,2027,코덱스 웹 조사(2026-12-18): 하카타역 광장의 음악과 조명 쇼가 새해에도 이어진다 — 척척이가 링크 열어 확인 (달 단위 철이라 그 달 전체로 둠),https://yokanavi.com/features/256485
+fukuoka,축제·행사,팀랩 후쿠오카성터 빛의 축제,12-18,12-31,2026,코덱스 웹 조사(2026-12-18): 마이즈루공원 성벽을 따라 관람객의 움직임에 반응하는 미디어아트를 만난다 — 척척이가 링크 열어 확인,https://yokanavi.com/events/274536
+fukuoka,축제·행사,팀랩 후쿠오카성터 빛의 축제,01-01,01-11,2027,코덱스 웹 조사(2026-12-18): 마이즈루공원 성벽을 활용한 야외 미디어아트 전시를 감상한다 — 척척이가 링크 열어 확인,https://yokanavi.com/events/274536
+fukuoka,축제·행사,다자이후 텐만구 매화철,02-01,02-28,평년,코덱스 웹 조사(2026-12-18): 근교 다자이후의 약 6000그루 매화가 경내를 물들이는 계절이다 — 척척이가 링크 열어 확인 (달 단위 철이라 그 달 전체로 둠),https://dazaifu.org/yearevents/
+fukuoka,축제·행사,노코노시마 유채꽃과 튤립,03-01,03-31,평년,코덱스 웹 조사(2026-12-18): 섬의 아이랜드파크에서 봄 유채꽃과 튤립을 감상한다 — 척척이가 링크 열어 확인 (달 단위 철이라 그 달 전체로 둠),https://nokonoshima.com/flowers-mar
+fukuoka,축제·행사,노코노시마 양귀비와 철쭉,04-01,04-30,평년,코덱스 웹 조사(2026-12-18): 아이랜드파크에서 바다를 배경으로 양귀비와 철쭉을 감상한다 — 척척이가 링크 열어 확인 (달 단위 철이라 그 달 전체로 둠),https://nokonoshima.com/flowers-apr
+fukuoka,축제·행사,하카타 오쿤치,10-23,10-24,평년,코덱스 웹 조사(2026-12-18): 구시다 신사에서 가을 수확에 감사를 표하고 신여 행렬을 선보인다 — 척척이가 링크 열어 확인,https://www.crossroadfukuoka.jp/feature/kushidashrine
+sapporo,축제·행사,뮌헨 크리스마스 마켓,12-18,12-25,2026,코덱스 웹 조사(2026-12-18): 오도리 공원 2초메에서 독일 음식과 크리스마스 장식품을 만난다 — 척척이가 링크 열어 확인,https://www.sapporo.travel/white-illumination/event/munich/
+sapporo,축제·행사,삿포로 화이트 일루미네이션,12-18,12-31,2026,코덱스 웹 조사(2026-12-18): 삿포로역 일대의 겨울 조명을 즐기며 오도리 공원 전시는 25일까지다 — 척척이가 링크 열어 확인,https://www.visit-hokkaido.jp/event/detail_11003.html
+sapporo,축제·행사,삿포로 화이트 일루미네이션,01-01,03-14,2027,코덱스 웹 조사(2026-12-18): 역 앞 대로는 2월 11일까지이며 역 남쪽 광장과 아카플라는 3월 14일까지 빛난다 — 척척이가 링크 열어 확인,https://www.visit-hokkaido.jp/event/detail_11003.html
+sapporo,축제·행사,조잔케이 모닥불 축제,01-20,02-18,2027,코덱스 웹 조사(2026-12-18): 온천 마을에서 겨울 캠핑과 모닥불 구이 체험을 즐긴다 — 척척이가 링크 열어 확인,https://jozankei.jp/event/yukitouro2027/
+sapporo,축제·행사,오타루 눈빛 거리,02-06,02-13,2027,코덱스 웹 조사(2026-12-18): 근교 오타루 운하와 옛 데미야선 철길을 촛불이 밝힌다 — 척척이가 링크 열어 확인,https://www.sapporo.travel/event/event-list/otaru-snow-light-path/
+sapporo,축제·행사,요사코이 소란 축제,06-09,06-13,2027,코덱스 웹 조사(2026-12-18): 오도리공원과 도심에서 나루코를 들고 추는 대규모 군무를 만난다 — 척척이가 링크 열어 확인,https://www.sapporo.travel/event/event-list/yosakoi_soran_festival/
+naha,축제·행사,류큐 등불 축제,12-18,12-31,2026,코덱스 웹 조사(2026-12-18): 요미탄의 류큐 왕국 재현 마을에 3000개가 넘는 등이 켜진다 — 척척이가 링크 열어 확인,https://visitokinawajapan.com/discover/events/ryukyu-lantern-festival/
+naha,축제·행사,류큐 등불 축제,01-01,03-31,2027,코덱스 웹 조사(2026-12-18): 요미탄의 류큐 왕국 재현 마을에 3000개가 넘는 등이 켜진다 — 척척이가 링크 열어 확인,https://visitokinawajapan.com/discover/events/ryukyu-lantern-festival/
+naha,축제·행사,히가시손 철쭉 축제,03-01,03-22,2027,코덱스 웹 조사(2026-12-18): 본섬 북부 히가시손의 언덕에 철쭉 5만 그루가 꽃을 피운다 — 척척이가 링크 열어 확인,https://visitokinawajapan.com/discover/events/higashi-village-azalea-festival/
+naha,축제·행사,류큐 가이엔사이 불꽃축제,04-17,04-17,2027,코덱스 웹 조사(2026-12-18): 기노완 트로피컬 비치에서 음악과 불꽃이 어우러지는 야간 공연이 열린다 — 척척이가 링크 열어 확인,https://visitokinawajapan.com/discover/events/ryukyu-kaiensai-fireworks/
+naha,축제·행사,나하 하리 용선 축제,05-03,05-05,평년,코덱스 웹 조사(2026-12-18): 나하에서 항해의 안전과 풍어를 기원하는 대형 용선 경주가 열린다 — 척척이가 링크 열어 확인,https://visitokinawajapan.com/travel-inspiration/hari-okinawa-maritime-festivals/
+naha,축제·행사,해양박공원 추라우미 불꽃대회,07-03,07-03,2027,코덱스 웹 조사(2026-12-18): 모토부 해양박공원 여름 축제의 불꽃놀이를 감상한다 — 척척이가 링크 열어 확인,https://oki-park.jp/kaiyohaku/events/detail/11575
+danang,축제·행사,다낭 신년 축제,12-30,12-31,2026,코덱스 웹 조사(2026-12-18): 한강변 바익당 보행자 거리에서 각국 음식과 문화 공연을 즐긴다 — 척척이가 링크 열어 확인,https://danangfantasticity.com/en/discovery/see-you-at-the-da-nang-new-year-festival-2027
+danang,축제·행사,다낭 신년 축제,01-01,01-03,2027,코덱스 웹 조사(2026-12-18): 새해 첫날 자정 용다리 불과 물 공연을 시작으로 한강변 야간 공연이 이어진다 — 척척이가 링크 열어 확인,https://danangfantasticity.com/en/news/da-nang-new-year-festival-2027-event-highlights-vibrant-colours-unforgettable-moments
+danang,축제·행사,호이안 뗏 축제,02-04,02-10,2027,코덱스 웹 조사(2026-12-18): 호이안 구시가지와 주변 동네에서 베트남 설을 기념한다 — 척척이가 링크 열어 확인,https://danangfantasticity.com/en/discovery/da-nang-events-and-festivals-in-2027
+danang,축제·행사,호이안 정월 대보름 축제,02-20,02-22,2027,코덱스 웹 조사(2026-12-18): 호이안 구시가지 일대에서 음력 첫 보름을 사흘간 기념한다 — 척척이가 링크 열어 확인,https://danangfantasticity.com/en/discovery/da-nang-events-and-festivals-in-2027
+danang,축제·행사,다낭 아오자이 축제,04-24,04-26,2027,코덱스 웹 조사(2026-12-18): 바익당 보행자 거리와 다낭 박물관에서 베트남 전통 의상을 선보인다 — 척척이가 링크 열어 확인,https://danangfantasticity.com/en/discovery/da-nang-events-and-festivals-in-2027
+nhatrang,축제·행사,혼째섬 크리스마스 어드벤트 행사,12-18,12-31,2026,코덱스 웹 조사(2026-12-18): 나트랑 메리어트 리조트에서 매일 오후 5시 30분 어린이 선물 행사를 연다 — 척척이가 링크 열어 확인,https://www.marriott.com/en-us/hotels/cxrht-nha-trang-marriott-resort-and-spa-hon-tre-island/experiences/seasonal-events/
+nhatrang,축제·행사,혼째섬 신년 카운트다운,12-31,12-31,2026,코덱스 웹 조사(2026-12-18): 메리어트 리조트에서 밤 10시부터 불쇼와 마술 등을 포함한 유료 파티를 연다 — 척척이가 링크 열어 확인,https://www.marriott.com/en-us/hotels/cxrht-nha-trang-marriott-resort-and-spa-hon-tre-island/experiences/seasonal-events/
+bangkok,축제·행사,아이콘시암 강변 일루미네이션,12-18,12-25,2026,코덱스 웹 조사(2026-12-18): 짜오프라야 강변에서 대형 트리 조명과 저녁 음악 공연을 즐긴다 — 척척이가 링크 열어 확인,https://iconsiam.com/en/events-activities/iconsiam-bangkok-illumination-2026
+bangkok,축제·행사,아이콘시암 어메이징 타일랜드 카운트다운,12-27,12-31,2026,코덱스 웹 조사(2026-12-18): 짜오프라야 강변에서 닷새간 공연과 연말 카운트다운을 즐긴다 — 척척이가 링크 열어 확인,https://www.thailandtravel.or.jp/news/171089/
+bangkok,축제·행사,춘절,02-06,02-06,2027,코덱스 웹 조사(2026-12-18): 태국 관광청이 공지한 중국 설 당일로 야오와랏에서 명절 분위기를 즐기기 좋다 — 척척이가 링크 열어 확인,https://www.thailandtravel.or.jp/about/calendar/
+bangkok,축제·행사,짜뚜짝공원 노란 타베부이아,03-01,03-31,평년,코덱스 웹 조사(2026-12-18): 짜뚜짝공원과 사남루앙 일대에서 나팔 모양의 노란 꽃이 핀다 — 척척이가 링크 열어 확인 (달 단위 철이라 그 달 전체로 둠),https://www.tatnews.org/2025/02/thailands-flower-blooming-calendar/
+cebu,축제·행사,막탄 전투 재현제,04-27,04-27,평년,코덱스 웹 조사(2026-12-18): 라푸라푸시 막탄 해변에서 역사적인 막탄 전투를 재현한다 — 척척이가 링크 열어 확인,https://tpb.gov.ph/events/kadaugan-sa-mactan/
+taipei,축제·행사,타이베이101 새해맞이 불꽃쇼,12-31,12-31,2026,코덱스 웹 조사(2026-12-18): 신이구에서 자정을 맞아 음악과 어우러지는 약 6분간의 불꽃쇼를 감상한다 — 척척이가 링크 열어 확인,https://www.taipei-101.com.tw/tw/newscontent/n20261208001-TAIPEI-101-Unveils-
+taipei,축제·행사,핑시 천등축제 스펀 행사,02-20,02-20,2027,코덱스 웹 조사(2026-12-18): 근교 신베이시 스펀광장에서 정월대보름을 맞아 소원을 담은 천등을 날린다 — 척척이가 링크 열어 확인,https://newtaipei.travel/zh-tw/news/detail/4038
+taipei,축제·행사,핑시 천등축제 핑시 행사,02-27,02-27,2027,코덱스 웹 조사(2026-12-18): 근교 핑시중학교에서 대규모 천등 날리기 행사가 열린다 — 척척이가 링크 열어 확인,https://newtaipei.travel/zh-tw/news/detail/4038
+taipei,축제·행사,도심 반딧불이 관찰철,04-01,05-31,평년,코덱스 웹 조사(2026-12-18): 다안삼림공원과 룽싱화위안 등에서 봄밤 반딧불이를 관찰할 수 있다 — 척척이가 링크 열어 확인 (달 단위 철이라 그 달 전체로 둠),https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=CB4C668404504C03
+guam,축제·행사,차모로 문화의 달,03-01,03-31,평년,코덱스 웹 조사(2026-12-18): 괌 원주민 차모로의 언어와 역사 및 전통문화를 기념하는 달이다 — 척척이가 링크 열어 확인,https://www.visitguam.com/events/signature-events/
+guam,축제·행사,괌 미크로네시아 아일랜드 페어,04-30,05-02,2027,코덱스 웹 조사(2026-12-18): 이파오 비치에서 미크로네시아 각 섬의 전통 춤과 음식과 수공예를 만난다 — 척척이가 링크 열어 확인,https://www.visitguam.com/gmif/
+rome,축제·행사,나보나 광장 크리스마스 축제,12-18,12-31,2026,코덱스 웹 조사(2026-12-18): 바로크 광장에서 전통 수공예품과 먹거리와 거리 공연을 즐긴다 — 척척이가 링크 열어 확인,https://www.turismoroma.it/en/events/markets-villages-and-christmas-fairs-2026
+rome,축제·행사,나보나 광장 크리스마스 축제,01-01,01-06,2027,코덱스 웹 조사(2026-12-18): 전통 장터와 공연이 이어지며 6일 베파나 축일에 절정을 맞는다 — 척척이가 링크 열어 확인,https://www.turismoroma.it/en/events/markets-villages-and-christmas-fairs-2026
+rome,축제·행사,교황 성탄절 우르비 에트 오르비 축복,12-25,12-25,2026,코덱스 웹 조사(2026-12-18): 정오에 성 베드로 대성전 중앙 발코니에서 교황이 성탄 축복을 전한다 — 척척이가 링크 열어 확인,https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/24/261124b.html
+rome,축제·행사,로마 신년 퍼레이드,01-01,01-01,2027,코덱스 웹 조사(2026-12-18): 오후 3시 30분 빌라 보르게세에서 출발해 포폴로 광장과 스페인 광장으로 행진한다 — 척척이가 링크 열어 확인,https://turismoroma.it/en/node/180990
+rome,축제·행사,성금요일 십자가의 길 행렬,03-26,03-26,2027,코덱스 웹 조사(2026-12-18): 로마 교구가 시내 거리를 따라 이동하는 십자가의 길 행사를 진행한다 — 척척이가 링크 열어 확인,https://www.diocesidiroma.it/evento/via-crucis-itinerante-per-le-vie-di-roma-animata-dal-servizio-orp/
+rome,축제·행사,부활절,03-28,03-28,2027,코덱스 웹 조사(2026-12-18): 로마의 대성당과 교회에서 부활을 기념하는 특별 미사가 열린다 — 척척이가 링크 열어 확인,https://www.diocesidiroma.it/evento/pasqua-di-resurrezione-3/
+rome,축제·행사,스페인 계단 철쭉 장식,04-01,05-31,평년,코덱스 웹 조사(2026-12-18): 4~5월 중 약 한 달간 스페인 계단을 흰색과 연보라색 철쭉으로 꾸미며 날씨에 따라 달라진다 — 척척이가 링크 열어 확인 (달 단위 철이라 그 달 전체로 둠),https://www.turismoroma.it/en/page/may-rome-key-dates-and-events-today-past
+rome,축제·행사,아벤티노 장미정원 봄 개화,05-01,05-31,평년,코덱스 웹 조사(2026-12-18): 아벤티노 언덕에서 1000종 넘는 장미와 로마 시내 전망을 즐기기 좋은 시기다 — 척척이가 링크 열어 확인 (달 단위 철이라 그 달 전체로 둠),https://www.turismoroma.it/en/page/may-rome-key-dates-and-events-today-past
+fukuoka,축제·행사,하코자키구 다마세세리,01-03,01-03,평년,"매년 1월 3일 나무 공 다툼 신년 행사 — Gemini(Antigravity) 교차 확인 2026-12-18 추가, 척척이 링크 확인",https://gofukuoka.jp/f-festival.html
+fukuoka,축제·행사,도카에비스 대제,01-08,01-11,평년,"매년 1월 8～11일, 9일 게이샤 참배 — Gemini(Antigravity) 교차 확인 2026-12-18 추가, 척척이 링크 확인",https://gofukuoka.jp/f-festival.html
+naha,축제·행사,슈리성 신춘의 연회,01-01,01-03,2027,"2027/01/01～01/03 류큐 왕국 새해 궁중 의식 재현(코덱스 조사에도 있음) — Gemini(Antigravity) 교차 확인 2026-12-18 추가, 척척이 링크 확인",https://visitokinawajapan.com/discover/events/shurijo-castle-new-year-celebration/
