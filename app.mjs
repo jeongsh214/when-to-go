@@ -79,6 +79,7 @@ async function run() {
   const top = L.topDepartures(p, nights, first, last, 3, burden, common.EVENT_W, common.PRICE_W);
   if (!top.length) { $("warn").innerHTML = `<div class="warn">출발 가능 기간을 다시 골라 주세요.</div>`; $("neon").classList.remove("stale"); return; }
   render(c, p, top, nights, today, warn, refRaw);
+  setTip(c, p, nights, first, last, burden);
 }
 
 function render(c, p, top, nights, today, warn, refRaw) {
@@ -138,10 +139,10 @@ function render(c, p, top, nights, today, warn, refRaw) {
       `<div class="bar"><i style="width:${pct(r.p)};background:${lc}"></i></div><div style="min-height:16px">${markHtml(r.기호)}</div>`; };
   let rows = "";
   for (let w = L.addDays(p[0].date, -L.weekday(p[0].date)); w <= p.at(-1).date; w = L.addDays(w, 7))
-    rows += "<tr>" + range(w, 7).map((x) => (!by[x] ? '<td class="e"></td>' : `<td${tripSet.has(x) ? ` style="border:2px solid;${glowB}"` : ""}>${cell(by[x])}</td>`)).join("") + "</tr>";
+    rows += "<tr>" + range(w, 7).map((x) => (!by[x] ? '<td class="e"></td>' : `<td tabindex="0" data-d="${x}"${tripSet.has(x) ? ` style="border:2px solid;${glowB}"` : ""}>${cell(by[x])}</td>`)).join("") + "</tr>";
   const pc = `<div class="pc-only"><table class="cal"><tr>${[...WEEK].map((x, i) => `<th style="color:${DAY_COLOR[i] || "#CBD5E1"}">${x}</th>`).join("")}</tr>${rows}</table></div>`;
   const li = (r) => { const [, , lc, tc] = L.status(r.p);
-    return `<div class="li"><span style="color:${DAY_COLOR[L.weekday(r.date)] || "#E2E8F0"}">${md_(r.date)} ${WEEK[L.weekday(r.date)]}</span>` +
+    return `<div class="li" tabindex="0" data-d="${r.date}"><span style="color:${DAY_COLOR[L.weekday(r.date)] || "#E2E8F0"}">${md_(r.date)} ${WEEK[L.weekday(r.date)]}</span>` +
       `<div class="bar" style="margin:0;height:8px"><i style="height:8px;width:${pct(r.p)};background:${lc};box-shadow:0 0 6px ${lc}"></i></div>` +
       `<span style="font-weight:700;text-align:right;color:${tc}">${pct(r.p)}</span><span>${markHtml(r.기호)}</span></div>`; };
   let ph = "", mon = "", inTrip = false;
@@ -155,7 +156,7 @@ function render(c, p, top, nights, today, warn, refRaw) {
   }
   if (inTrip) ph += "</div>";
   let cal = `<h3>달력 — 날마다 조건이 맞을 확률</h3>${pc}<div class="ph-only">${ph}</div>` +
-    `<p class="cap">기호: ★ 행사 기간(추천 점수에 자동 반영 — 행사 날의 좋은 날은 1.5배로 셈) · ◆ 현지 공휴일 · ● 한국 공휴일 · 네온 테두리 = 1위 여행 날들. ` +
+    `<p class="cap">날짜 칸에 마우스를 올리거나 누르면 그날 점수에 들어간 요인이 보여요. 기호: ★ 행사 기간(추천 점수에 자동 반영 — 행사 날의 좋은 날은 1.5배로 셈) · ◆ 현지 공휴일 · ● 한국 공휴일 · 네온 테두리 = 1위 여행 날들. ` +
     `글자 색: ✓ 80% 이상 초록 · △ 50% 이상 노랑 · ! 50% 미만 빨강. 1～7일 뒤 = 보정 예보, 8～14일 뒤 = 앙상블(검증 안 됨), 그 뒤 = 평년(2015～2024 같은 날짜 ±7일)</p>` +
     `<p class="cap">공휴일: 현지 = ${esc(c.hstate.현지)} · 한국 = ${esc(c.hstate.한국)}</p>`;
   const refs = L.reference(c, p.slice(0, 21).map((r) => r.date), refRaw);
@@ -212,5 +213,53 @@ function render(c, p, top, nights, today, warn, refRaw) {
     `<p class="cap">출처: 조건 = 데이터분석팀 기준표.csv · 이벤트 = 이벤트표.csv · 나머지 = 자료조사팀 여행지선호표.csv (2026-12-17) · 자료 굽기 ${common.built}</p>`;
   $("rule").lastElementChild.innerHTML = g;
 }
+
+// ---------- 달력 말풍선: 그날 점수 요인(2026-12-18 대표 지시, 계획비교_달력요인.md) ----------
+// PC = 마우스 올리면 칸 옆(누르면 고정), 핸드폰 = 누르면 화면 아래 상자. Esc·바깥 누르기·✕로 닫힘. 점수는 순위와 같은 scoreAll.
+const tip = document.createElement("div");
+tip.id = "tip"; tip.hidden = true; tip.setAttribute("role", "dialog"); tip.setAttribute("aria-label", "그날 점수 요인");
+document.body.append(tip);
+let tipHtml = () => "", pinned = null;
+function setTip(c, p, nights, first, last, burden) {
+  const by = Object.fromEntries(p.map((r) => [r.date, r]));
+  const all = L.scoreAll(p, nights, burden, common.EVENT_W, common.PRICE_W), sc = Object.fromEntries(all.map((r) => [r.출발, r]));
+  const rank = Object.fromEntries(all.filter((r) => first <= r.출발 && r.출발 <= last).sort((a, b) => b.점수 - a.점수).map((r, i) => [r.출발, i + 1]));
+  const n2 = (x) => x.toFixed(2);
+  tipHtml = (d) => {
+    const r = by[d], s = sc[d], hol = c.holidays.filter((h) => h.date === d);
+    const [sym, , , tc] = L.status(r.p);
+    let h = `<button class="x" aria-label="닫기">✕</button><b>${md_(d)} (${WEEK[L.weekday(d)]})</b>` +
+      `<div>날씨 조건 확률 <b style="color:${tc}">${sym} ${pct(r.p)}</b> · ${BADGE[r.출처]} · 표본 ${r.표본}</div>`;
+    if (r.이벤트) h += `<div style="color:#FFD54A">★ ${esc(r.이벤트)}<br><span class="muted">행사 날 → 좋은 날 1.5배(+${common.EVENT_W}×${pct(r.p)} = +${n2(common.EVENT_W * r.p)}일)</span></div>`;
+    for (const x of hol) h += `<div>${x.구분 === "현지" ? "◆ 현지" : "● 한국"} 공휴일: ${esc(x.이름)} <span class="muted">(확률엔 안 씀${x.구분 === "한국" ? " · 한국 연휴는 항공권 부담에 반영" : ""})</span></div>`;
+    if (!s) return h + `<div class="muted sep">이날 출발하면 ${nights}박이 120일 범위를 넘어 계산 안 해요.</div>`;
+    const fare = s.가격부담 >= 1 ? "한국 연휴 출발" : s.가격부담 > 0 ? "주말(금·토) 출발" : "없음";
+    return h + `<div class="sep"><b>이날 출발 ${nights}박 ${nights + 1}일이면</b></div>` +
+      `<div>좋은 날 합 ${n2(s.기대충족일수)}일 + 행사 가산 ${n2(s.행사가산)}</div>` +
+      `<div>✈ 항공권 부담: ${fare}${s.가격부담 ? ` (×${n2(1 - common.PRICE_W * s.가격부담)})` : ""}</div>` +
+      `<div>= 점수 <b>${n2(s.점수)}</b> · ${rank[d] ? `출발 가능 기간 안 ${rank[d]}위` : "출발 가능 기간 밖"}</div>`;
+  };
+  hideTip();
+}
+function showTip(el, pin) {
+  tip.innerHTML = tipHtml(el.dataset.d);
+  tip.hidden = false;
+  pinned = pin ? el : null;
+  if (matchMedia("(max-width:640px)").matches) { tip.style.left = tip.style.top = ""; return; }  // 핸드폰: CSS로 화면 아래
+  const r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+  const left = r.right + 8 + w < innerWidth ? r.right + 8 : Math.max(8, r.left - 8 - w);
+  tip.style.left = left + scrollX + "px";
+  tip.style.top = Math.min(Math.max(8, r.top), innerHeight - h - 8) + scrollY + "px";
+}
+function hideTip() { tip.hidden = true; pinned = null; }
+const cellOf = (e) => e.target.closest?.("[data-d]");
+$("t2").addEventListener("pointerover", (e) => { const el = cellOf(e); if (el && e.pointerType === "mouse" && !pinned) showTip(el, false); });
+$("t2").addEventListener("pointerout", (e) => { const el = cellOf(e);
+  if (el && e.pointerType === "mouse" && !pinned && !el.contains(e.relatedTarget)) hideTip(); });
+$("t2").addEventListener("click", (e) => { const el = cellOf(e); if (el) pinned === el ? hideTip() : showTip(el, true); });
+$("t2").addEventListener("focusin", (e) => { const el = cellOf(e); if (el && e.target.matches(":focus-visible")) showTip(el, false); });
+$("t2").addEventListener("keydown", (e) => { const el = cellOf(e); if (el && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); showTip(el, true); } });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !tip.hidden) { const back = pinned; hideTip(); back?.focus(); } });
+document.addEventListener("click", (e) => { if (!tip.hidden && (e.target.closest(".x") || (!tip.contains(e.target) && !cellOf(e)))) hideTip(); });
 
 run();

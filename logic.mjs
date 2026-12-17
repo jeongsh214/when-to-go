@@ -103,19 +103,24 @@ export function priceBurden(dates, krDays) {
   return dates.map((d) => (peak.has(d) ? 1.0 : [4, 5].includes(weekday(d)) ? 0.4 : 0.0));
 }
 
-export function topDepartures(p, nights, first, last, k, burden, EVENT_W, PRICE_W) {
+/** 출발할 수 있는 모든 날의 점수 풀이(달력 말풍선도 이것을 그대로 씀 — 순위와 숫자가 어긋나지 않게). */
+export function scoreAll(p, nights, burden, EVENT_W, PRICE_W) {
   const rows = [];
   for (let i = 0; i < p.length - nights; i++) {
     const d = p[i].date;
-    if (!(first <= d && d <= last)) continue;
     const part = p.slice(i, i + nights + 1);
     const s = part.reduce((a, r) => a + r.p, 0);
     const bonus = EVENT_W * part.reduce((a, r) => a + (r.이벤트 !== "" ? r.p : 0), 0);
     const b = burden[d] ?? 0;
     rows.push({ 출발: d, 기대충족일수: s, 일수: nights + 1, 행사일수: part.filter((r) => r.이벤트 !== "").length,
-                가격부담: b, 점수: (s + bonus) * (1 - PRICE_W * b) });
+                행사가산: bonus, 가격부담: b, 점수: (s + bonus) * (1 - PRICE_W * b) });
   }
-  return rows.sort((a, b) => b.점수 - a.점수).slice(0, k);  // 정렬은 안정(같은 점수면 이른 날 먼저 — pandas stable과 같음)
+  return rows;
+}
+
+export function topDepartures(p, nights, first, last, k, burden, EVENT_W, PRICE_W) {
+  return scoreAll(p, nights, burden, EVENT_W, PRICE_W).filter((r) => first <= r.출발 && r.출발 <= last)
+    .sort((a, b) => b.점수 - a.점수).slice(0, k);  // 정렬은 안정(같은 점수면 이른 날 먼저 — pandas stable과 같음)
 }
 
 // ---------- 달력 기호 (extra.marks) ----------
