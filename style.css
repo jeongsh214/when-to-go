@@ -1,0 +1,91 @@
+/* 시안 D 네온 스카이라인 — app.py CSS를 그대로 옮기고 Streamlit 부분만 HTML 요소로 바꿈(2026-12-18) */
+*{box-sizing:border-box}
+body{margin:0;background:#0B1020;color:#E2E8F0;font-family:system-ui,-apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.5}
+a{color:#7DD3FC}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 24px 40px}
+.pc-only{display:block}.ph-only{display:none}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.ttl{font-size:24px;font-weight:900;color:#F8FAFC;letter-spacing:-.5px}
+.muted{color:#94A3B8;font-size:13px}
+.ctl{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:14px;margin:14px 0}
+.ctl label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:#CBD5E1}
+.ctl select,.ctl input{background:#141C33;color:#F8FAFC;border:1px solid #2A3557;border-radius:10px;padding:0 12px;min-height:44px;font-size:15px;color-scheme:dark;width:100%}
+.ctl .rng span{display:flex;align-items:center;gap:6px}
+.warn{background:#3B2F0B;border:1px solid #6B5512;color:#FDE68A;border-radius:10px;padding:10px 14px;margin:8px 0;font-size:14px}
+.err{background:#3B0B16;border-color:#7A1C33;color:#FECDD3}
+.neon{background:#070B17;border:1px solid #1C2540;border-radius:22px;padding:22px 26px 14px;display:flex;flex-direction:column;gap:8px;position:relative;overflow:hidden;min-height:200px}
+.neon .row,.neon .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.eyebrow{font-size:13px;letter-spacing:3px;font-weight:700}
+.pill{padding:6px 14px;border-radius:999px;border:2px solid;font-size:15px;font-weight:700}
+.tabs{display:flex;gap:4px;border-bottom:1px solid #2A3557;margin:18px 0 8px}
+.tabs button{background:none;border:0;border-bottom:3px solid transparent;color:#CBD5E1;font-size:15px;min-height:44px;padding:0 16px;cursor:pointer}
+.tabs button[aria-selected=true]{color:#F8FAFC;border-bottom-color:#3DFFA2;font-weight:700}
+.best{margin:14px 0 4px}
+.big{font-size:44px;font-weight:900;letter-spacing:-1.2px;color:#F8FAFC;line-height:1.15}
+.best .line{font-size:15px;color:#CBD5E1}
+.rank{background:#141C33;border-radius:12px;padding:10px 14px;margin-bottom:8px}
+.rank .r1{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:15px;min-height:28px}
+h3{font-size:20px;color:#F8FAFC;margin:12px 0}
+.cal{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:4px}
+.cal th{font-size:13px;color:#CBD5E1;font-weight:700;padding:4px 0}
+.cal td{background:#141C33;border-radius:10px;padding:6px 6px 5px;vertical-align:top;font-size:12px;overflow:hidden}
+.cal td.e{background:transparent}
+.cal .v{font-size:16px;font-weight:700}
+.bar{height:6px;border-radius:3px;background:#24304F;margin-top:3px}
+.bar i{display:block;height:6px;border-radius:3px}
+.li{display:grid;grid-template-columns:70px minmax(0,1fr) 44px 34px;align-items:center;gap:10px;min-height:44px;padding:0 12px;border-radius:12px;background:#141C33;margin-bottom:6px;font-size:14px}
+.trip{border:2px solid;border-radius:16px;padding:6px 6px 0;margin-bottom:6px}
+.mh{font-size:15px;font-weight:700;color:#F8FAFC;margin:12px 0 6px}
+.cap{color:#94A3B8;font-size:13px;margin:8px 0}
+hr{border:0;border-top:1px solid #2A3557;margin:24px 0 12px}
+details{border:1px solid #2A3557;border-radius:12px;margin:10px 0;background:#0E1528}
+details>summary{cursor:pointer;padding:0 16px;min-height:44px;display:flex;align-items:center;font-size:15px;color:#F8FAFC}
+details>div{padding:4px 16px 14px;font-size:14px}
+details details{background:#0B1020}
+.tw{overflow-x:auto;margin:6px 0 12px}
+table.t{border-collapse:collapse;font-size:13px;white-space:nowrap}
+table.t th,table.t td{border:1px solid #24304F;padding:4px 8px;text-align:left;vertical-align:top}
+table.t th{background:#141C33;color:#CBD5E1}
+table.t td.wrapc{white-space:normal;min-width:240px}
+img.fig{max-width:100%;border-radius:8px;background:#fff}
+.foot{margin-top:20px}
+/* 네온 6묶음 + 바닥선을 겹쳐 놓고 왼→오 차례로 깜빡이며 켜짐 / 바꾸는 동안 차례로 꺼짐(초당 3번 미만) */
+.lm{display:grid}.lm>.ly{grid-area:1/1;width:100%;height:auto;display:block}
+@keyframes flickOn{0%{opacity:0}8%{opacity:1}16%{opacity:.15}30%{opacity:1}42%{opacity:.35}58%,100%{opacity:1}}
+@keyframes flickOff{0%{opacity:1}35%{opacity:.25}50%{opacity:.7}100%{opacity:.05}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.ly{animation:flickOn 1.2s linear both}
+.ly1{animation-delay:.15s}.ly2{animation-delay:.3s}.ly3{animation-delay:.45s}.ly4{animation-delay:.6s}.ly5{animation-delay:.75s}.ly6{animation-delay:.9s}
+.stale .ly{animation:flickOff .3s ease-in both}
+.stale .ly1{animation-delay:.08s}.stale .ly2{animation-delay:.16s}.stale .ly3{animation-delay:.24s}
+.stale .ly4{animation-delay:.32s}.stale .ly5{animation-delay:.4s}.stale .ly6{animation-delay:.48s}
+.best{animation:rise .6s ease-out 1s both}
+.rank{animation:rise .6s ease-out 1.3s both}.rank+.rank{animation-delay:1.5s}
+/* 계절·행사 효과 */
+.fx{position:absolute;inset:0;pointer-events:none;z-index:2}
+.fx i,.fx b{position:absolute;display:block;top:-28px;animation-timing-function:linear;animation-iteration-count:infinite}
+.fx.petals i{width:calc(10px*var(--s));height:calc(7px*var(--s));border-radius:80% 0 80% 0;background:#FFC1E3;box-shadow:0 0 6px #FF8AD8;animation-name:sway}
+.fx.leaves i{width:calc(11px*var(--s));height:calc(11px*var(--s));border-radius:0 80% 0 80%;background:#FF9A3D;box-shadow:0 0 6px #FFA24A;animation-name:sway}
+@keyframes sway{0%{transform:translate(0,0) rotate(0)}25%{transform:translate(26px,110px) rotate(100deg)}50%{transform:translate(-6px,220px) rotate(190deg)}75%{transform:translate(22px,330px) rotate(280deg)}100%{transform:translate(0,460px) rotate(360deg)}}
+.fx.snow i{width:calc(6px*var(--s));height:calc(6px*var(--s));border-radius:50%;background:#fff;box-shadow:0 0 6px #fff;opacity:.9;animation-name:drift}
+@keyframes drift{0%{transform:translate(0,0)}50%{transform:translate(16px,230px)}100%{transform:translate(-6px,460px)}}
+.fx.rain i{width:1.6px;height:calc(24px*var(--s));background:linear-gradient(transparent,#A9DBFF);opacity:.75;animation-name:rain}
+@keyframes rain{to{transform:translateY(470px)}}
+.fx.rain b{top:auto;bottom:13%;width:34px;height:7px;border:1.5px solid #A9DBFF;border-radius:50%;opacity:0;animation:ripple 1.6s ease-out infinite}
+@keyframes ripple{0%{transform:scale(.2);opacity:.9}100%{transform:scale(1.7);opacity:0}}
+.fx.lights i{top:auto;bottom:-24px;width:calc(9px*var(--s));height:calc(12px*var(--s));border-radius:40%;background:#FFD27A;box-shadow:0 0 10px #FFB13D,0 0 22px #FF8A00;animation-name:up}
+@keyframes up{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-400px);opacity:0}}
+.fx.sparkle i{width:calc(4px*var(--s));height:calc(4px*var(--s));border-radius:50%;background:#fff;box-shadow:0 0 8px #fff;animation-name:tw;animation-timing-function:ease-in-out}
+@keyframes tw{0%,100%{opacity:0;transform:scale(.3)}50%{opacity:.95;transform:scale(1)}}
+.fx.fireworks i{width:4px;height:4px;border-radius:50%;color:#FFD54A;background:currentColor;animation-name:boom;animation-timing-function:ease-out;
+ box-shadow:0 -46px 0 currentColor,33px -33px 0 #FF7AC8,46px 0 0 currentColor,33px 33px 0 #7DF9FF,0 46px 0 currentColor,-33px 33px 0 #FF7AC8,-46px 0 0 currentColor,-33px -33px 0 #7DF9FF}
+.fx.fireworks i:nth-child(2n){color:#FF7AC8}.fx.fireworks i:nth-child(3n){color:#7DF9FF}
+@keyframes boom{0%{transform:scale(.05);opacity:0}12%{opacity:1}65%{opacity:.85}100%{transform:scale(calc(1.1*var(--s)));opacity:0}}
+@media (prefers-reduced-motion:reduce){.ly,.stale .ly,.best,.rank{animation:none}.fx{display:none}}
+@media (max-width:640px){
+ .pc-only{display:none}.ph-only{display:block}
+ .wrap{padding:18px 13px 32px}
+ .ctl{grid-template-columns:1fr}
+ .ttl{font-size:20px}.big{font-size:30px}.neon{padding:14px 14px 12px;border-radius:18px}
+ .eyebrow{font-size:12px}.pill{font-size:13px;padding:4px 10px}
+}
